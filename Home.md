@@ -6,6 +6,8 @@ A medição de métricas é, actualmente, muito comum nas engenharias. As métri
 
 Este projecto consiste em criar numa componente que seja possível verificar algumas métricas simples de classes ou projectos e os seus respectivos valores.
 
-Para poder iniciar com este componente no pa.iscte.pidesco poderá seguir os 
+Para poder iniciar com este componente no pa.iscte.pidesco poderá seguir os [Primeiros Passos](https://github.com/AnderPT/metricas/wiki/Primeiros-Passos)
+
+Para obter mais informações sobre o ponto de extensão para adicionar uma nova métrica [Clique Aqui]()
 
 Alguma questão não hesite em contactar.

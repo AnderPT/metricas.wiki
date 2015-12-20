@@ -10,6 +10,6 @@ Para poder iniciar com este componente no pa.iscte.pidesco poderá seguir os [Pr
 
 Para obter mais informações sobre o ponto de extensão para adicionar uma nova métrica [Clique Aqui](https://github.com/AnderPT/metricas/wiki/Nova-Metrica---EXTPT)
 
-Para obter informações sobre o ponto de extensão para exportar as métricas [Clique Aqui]()
+Para obter informações sobre o ponto de extensão para exportar as métricas [Clique Aqui](https://github.com/AnderPT/metricas/wiki/Exportar-Metrica---EXTPT)
 
 Alguma questão não hesite em contactar.

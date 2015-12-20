@@ -6,3 +6,6 @@ A medição de métricas é, actualmente, muito comum nas engenharias. As métri
 
 Este projecto consiste em criar numa componente que seja possível verificar algumas métricas simples de classes ou projectos e os seus respectivos valores.
 
+Para poder iniciar com este componente no pa.iscte.pidesco poderá seguir os 
+
+Alguma questão não hesite em contactar.

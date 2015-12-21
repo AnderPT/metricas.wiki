@@ -2,9 +2,9 @@
 
 #### Introdução
 
-A medição de métricas é, actualmente, muito comum nas engenharias. As métricas permitem realizar uma das actividades fundamentais para o planeamento e gestão de um projecto. A partir destas, pode-se identificar a quantidade de esforço/custo das actividades que serão necessárias para a realização do projecto.
+A medição de métricas é, atualmente, muito comum nas engenharias. As métricas permitem realizar uma das atividades fundamentais para o planeamento e gestão de um projeto. A partir destas, pode-se identificar a quantidade de esforço/custo das actividades que serão necessárias para a realização do projecto.
 
-Este projecto consiste em criar numa componente que seja possível verificar algumas métricas simples de classes ou projectos e os seus respectivos valores.
+Este projeto consiste em criar um componente que permita verificar um conjunto de métricas simples de classes ou projetos e os seus respetivos valores.
 
 Para poder iniciar com este componente no pa.iscte.pidesco poderá seguir os [Primeiros Passos](https://github.com/AnderPT/metricas/wiki/Primeiros-Passos)
 

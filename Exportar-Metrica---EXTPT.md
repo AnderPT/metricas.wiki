@@ -12,20 +12,9 @@ Depois de implementar a classe e arrancar com o componente, quando as métricas 
 
 Exemplo de utilização
 
-> import pa.iscde.metrix.extensibility.ExportMetrix;
-> import pa.iscde.metrix.extensibility.typeExport;
-
-> public class TestExport implements ExportMetrix {
-
-> 	public TestExport() {
-> 		
-> 	}
-
-> 	@Override
-> 	public typeExport exportMetrix() {
-> 		
-> 		return typeExport.CSV;
-> 	}
-
-> }
+public void exportFile(HashMap<String, Integer> hashMap)
+{
+      String fileName;
+      CsvFileWriter.writeCsvFile(fileName, hashMap);
+}
 

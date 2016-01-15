@@ -15,7 +15,7 @@ Para obter mais informações sobre o ponto de extensão para adicionar uma nova
 
 Para obter informações sobre o ponto de extensão para exportar as métricas [Clique Aqui](https://github.com/AnderPT/metricas/wiki/Exportar-Metrica---EXTPT)
 
-### O que estamos a trabalhar para a próxima versão:
+##### O que estamos a trabalhar para a próxima versão:
 - Extensão permitidas para a nível do "Current Project" 
 
 

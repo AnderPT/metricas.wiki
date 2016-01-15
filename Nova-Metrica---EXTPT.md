@@ -7,7 +7,7 @@ Quando colocar o componente nas Extensões poderá clicar no botão do lado dire
 
 * newMetric - Extensão onde poderá adicionar o nome da métrica, e calculas o seu valor com a lista de métricas existentes.
 * newPredefinedMetric - Extensão onde poderá adicionar o nome como atributo do schema, escolher o tipo de métrica dos tipos disponibilizados do "Browse", e de seguida implementar o método onde escolherá as métricas que pretende fazer o calculo.
-*newMetricVisit - Extensão onde poderá adicionar o nome da métrica e calcular o seu valor utilizado uma classe que extenda o ASTVisitor. 
+* newMetricVisit - Extensão onde poderá adicionar o nome da métrica e calcular o seu valor utilizado uma classe que extenda o ASTVisitor. 
 
 #### New Predefined Metric 
 Condições:

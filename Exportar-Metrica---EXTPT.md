@@ -12,9 +12,9 @@ Depois de implementar a classe e arrancar com o componente, quando as métricas 
 
 Exemplo de utilização
 
-public void exportFile(HashMap<String, Integer> hashMap)
-{
-      String fileName;
-      CsvFileWriter.writeCsvFile(fileName, hashMap);
-}
+`public void exportFile(HashMap<String, Integer> hashMap)`
+`{`
+      `String fileName;`
+      `CsvFileWriter.writeCsvFile(fileName, hashMap);`
+`}`
 
